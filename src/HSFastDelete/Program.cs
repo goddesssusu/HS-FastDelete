@@ -17,7 +17,7 @@ namespace HubeSoft.FastDelete
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            // gespeicherte bzw. Windows-Sprache; /lang:de|en|es|fr hat Vorrang
+            // gespeicherte bzw. Windows-Sprache; /lang:de|en|es|fr|zh-Hans hat Vorrang
             args = Sprache.Start(args, Settings.LoadLanguage());
 
             bool fromExplorer = args.Any(a => IsSwitch(a, "explorer"));

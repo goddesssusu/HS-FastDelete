@@ -67,25 +67,30 @@ Name: "en"; MessagesFile: "compiler:Default.isl"
 Name: "de"; MessagesFile: "compiler:Languages\German.isl"
 Name: "es"; MessagesFile: "compiler:Languages\Spanish.isl"
 Name: "fr"; MessagesFile: "compiler:Languages\French.isl"
+Name: "zh"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
 
 [CustomMessages]
 en.AppComment=Delete files and folders in a flash – permanently or to the Recycle Bin
 de.AppComment=Dateien und Ordner blitzschnell löschen – endgültig oder in den Papierkorb
 es.AppComment=Elimine archivos y carpetas a toda velocidad, de forma definitiva o a la papelera
 fr.AppComment=Supprimer fichiers et dossiers en un éclair – définitivement ou vers la Corbeille
+zh.AppComment=快速删除文件和文件夹——永久删除或移入回收站
 ; Menütext im Explorer – muss zu „Menue_Kontext“ in den Texten des Programms passen
 en.MenuText=Delete with HS-FastDelete
 de.MenuText=Mit HS-FastDelete löschen
 es.MenuText=Eliminar con HS-FastDelete
 fr.MenuText=Supprimer avec HS-FastDelete
+zh.MenuText=使用 HS-FastDelete 删除
 en.TaskExplorer=Add “Delete with HS-FastDelete” to the Explorer context menu (right-click)
 de.TaskExplorer=„Mit HS-FastDelete löschen“ im Kontextmenü des Explorers (Rechtsklick) eintragen
 es.TaskExplorer=Añadir «Eliminar con HS-FastDelete» al menú contextual del Explorador (clic derecho)
 fr.TaskExplorer=Ajouter « Supprimer avec HS-FastDelete » au menu contextuel de l’Explorateur (clic droit)
+zh.TaskExplorer=将“使用 HS-FastDelete 删除”添加到资源管理器右键菜单
 en.PresetType=HS-FastDelete preset
 de.PresetType=HS-FastDelete-Vorgabe
 es.PresetType=Lista guardada de HS-FastDelete
 fr.PresetType=Préréglage HS-FastDelete
+zh.PresetType=HS-FastDelete 预设
 
 [Tasks]
 Name: "explorermenu"; Description: "{cm:TaskExplorer}"; GroupDescription: "Explorer:"

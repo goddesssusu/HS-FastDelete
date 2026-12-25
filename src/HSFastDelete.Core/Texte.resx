@@ -168,7 +168,7 @@ path ...		opens the window with these files and folders;
 preset.fdel	opens a saved preset.
 preset.fdel /auto	runs the preset at once without confirmation and closes
 		the window afterwards – e.g. for Windows Task Scheduler.
-/lang:de|en|es|fr	language for this start.
+/lang:de|en|es|fr|zh-Hans	language for this start.
 
 Exit codes: 0 = no errors, 1 = with errors, 2 = cancelled, 3 = invalid preset.
 
@@ -312,7 +312,7 @@ Options:
                       %LOCALAPPDATA%\HubeSoft\HS-FastDelete\Protokolle).
   /contextmenu:on     add "Delete with HS-FastDelete" to the Explorer context
   /contextmenu:off    menu, or remove it again (current user).
-  /lang:de|en|es|fr   language of the messages (default: as chosen in the
+  /lang:de|en|es|fr|zh-Hans   language of the messages (default: as chosen in the
                       program, otherwise as Windows).
   /?                  this help.
 

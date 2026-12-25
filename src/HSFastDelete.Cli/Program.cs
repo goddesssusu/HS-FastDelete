@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
+using System.Text;
 using System.Threading;
 using HubeSoft.Design;
 using static HubeSoft.FastDelete.Texte;
@@ -20,8 +21,13 @@ namespace HubeSoft.FastDelete.Cli
 
         private static int Main(string[] args)
         {
-            // im Programm gewählte Sprache bzw. Windows-Sprache; /lang:de|en|es|fr hat Vorrang
+            // im Programm gewählte Sprache bzw. Windows-Sprache; /lang:de|en|es|fr|zh-Hans hat Vorrang
             args = Sprache.Start(args, AppInfo.SavedLanguage());
+            if (Sprache.Aktiv == "zh-Hans")
+            {
+                Console.InputEncoding = new UTF8Encoding(false);
+                Console.OutputEncoding = new UTF8Encoding(false);
+            }
             CliOptions o = CliOptions.Parse(args);
             if (o.Help)
             {
@@ -204,7 +210,7 @@ namespace HubeSoft.FastDelete.Cli
 
         private static void Err(string text) => Console.Error.WriteLine(Plain(text));
 
-        /// <summary>Die Konsole nutzt meist Codepage 850: typografische Zeichen durch einfache ersetzen.</summary>
+        /// <summary>In älteren Konsolen nur darstellbare typografische Zeichen verwenden; Chinesisch läuft über UTF-8.</summary>
         internal static string Plain(string text) => text
             .Replace('„', '"').Replace('“', '"').Replace('”', '"').Replace('›', '>')
             .Replace('‚', '\'').Replace('‘', '\'').Replace('’', '\'')

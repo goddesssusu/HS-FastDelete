@@ -1,6 +1,6 @@
 # HS-FastDelete
 
-[English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français**
+[English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [简体中文](README.zh-Hans.md)
 
 Supprimez fichiers et dossiers en un éclair – définitivement ou vers la Corbeille.
 
@@ -21,7 +21,7 @@ HS-FastDelete (en abrégé **HS-fDel**) supprime les grands dossiers contenant d
 - **Journal** après chaque suppression : entrées, résultat, début, fin et durée, toutes les erreurs.
 - **Sûr :** les liens (jonctions, liens symboliques) sont supprimés uniquement en tant que liens ; leur cible reste intacte. Les lecteurs et les dossiers de Windows, des programmes et de l’utilisateur sont protégés. Le programme demande confirmation avant une suppression définitive. Si vous ne le souhaitez pas, désactivez-la sous *Outils → Demander confirmation avant de supprimer définitivement* ; le choix est mémorisé. Si « Vers la Corbeille » est choisi et que des éléments se trouvent sur un lecteur réseau, la question est toujours posée.
 - **La protection en écriture est respectée :** les fichiers en lecture seule (p. ex. dans `.git\objects`) ne sont **pas** supprimés définitivement par défaut : ils restent avec leurs dossiers, l’entrée est « partielle » (ce n’est pas une erreur) et le journal cite chacun d’eux. Pour les supprimer aussi, activez *Outils → Supprimer les fichiers en lecture seule (retirer la protection)* (mémorisé) ou utilisez `/readonly`.
-- **Quatre langues :** français, allemand, anglais et espagnol ; au premier démarrage comme Windows (sinon l’anglais), modifiable dans le menu *Langue* ; également pour l’installation, la ligne de commande et le menu contextuel de l’Explorateur
+- **Cinq langues :** français, allemand, anglais, espagnol et chinois simplifié ; au premier démarrage comme Windows (sinon l’anglais), modifiable dans le menu *Langue* ; également pour l’installation, la ligne de commande et le menu contextuel de l’Explorateur
 - Apparence claire et sombre (suit Windows par défaut), thèmes à contraste élevé de Windows
 - Accessible : contraste minimal selon WCAG 2.1 AA, police suivant la taille du texte de Windows, utilisation complète au clavier, messages d’état pour les lecteurs d’écran
 - Programme 64 bits, aucun environnement d’exécution à installer
@@ -109,7 +109,7 @@ HS-fDel.exe /contextmenu:on | /contextmenu:off
 | `/save:<fichier.fdel>` | enregistrer chemins et options comme préréglage, sans supprimer |
 | `/nolog` | ne pas écrire de journal |
 | `/contextmenu:on\|off` | ajouter ou retirer le menu contextuel de l’Explorateur pour l’utilisateur connecté |
-| `/lang:de\|en\|es\|fr` | langue pour cet appel (aussi pour `HS-FastDelete.exe`) |
+| `/lang:de\|en\|es\|fr\|zh-Hans` | langue pour cet appel (aussi pour `HS-FastDelete.exe`) |
 
 Sans `/lang`, la langue choisie dans le programme s’applique, sinon celle de Windows. Les commutateurs allemands des versions précédentes (`/endgueltig`, `/ja`, `/ruhig`, `/papierkorb`, `/schreibschutz`, `/wiederholen`, `/speichern`, `/keinprotokoll`, `/kontextmenue:ein|aus`) restent reconnus : les scripts et tâches planifiées existants fonctionnent sans modification.
 
@@ -128,7 +128,7 @@ Configuration requise : Windows 10 ou 11 (64 bits). Le .NET Framework 4.8 néces
 
 | Fichier | Description |
 |---|---|
-| `HS-FastDelete_Setup.exe` | Programme d’installation (recommandé), en quatre langues. Installe pour l’utilisateur actuel sans droits d’administrateur, ajoute si vous le souhaitez le menu contextuel de l’Explorateur et ouvre les préréglages `*.fdel` par double-clic ; désinstallation via *Paramètres › Applications*. |
+| `HS-FastDelete_Setup.exe` | Programme d’installation (recommandé), en cinq langues. Installe pour l’utilisateur actuel sans droits d’administrateur, ajoute si vous le souhaitez le menu contextuel de l’Explorateur et ouvre les préréglages `*.fdel` par double-clic ; désinstallation via *Paramètres › Applications*. |
 | `HS-FastDelete.zip` | Version portable : décompressez et lancez `HS-FastDelete.exe`. Menu contextuel via *Outils › Ajouter au menu contextuel de l’Explorateur*. |
 
 Les fichiers sont disponibles sous [Releases](../../releases).

@@ -4,8 +4,8 @@ using HubeSoft.Design;
 namespace HubeSoft.FastDelete
 {
     /// <summary>
-    /// Alle Texte des Programms: Texte.resx (Englisch, gilt als Rückfall) sowie Texte.de/.es/.fr.resx.
-    /// Neuer Text = Schlüssel in allen vier Dateien; prüfen mit <c>tools\Pruefe-Sprachen.ps1</c>.
+    /// Alle Texte des Programms: Texte.resx (Englisch, gilt als Rückfall) sowie Texte.de/.es/.fr/.zh-Hans.resx.
+    /// Neuer Text = Schlüssel in allen Sprachdateien; prüfen mit <c>tools\Pruefe-Sprachen.ps1</c>.
     /// Einbinden mit <c>using static HubeSoft.FastDelete.Texte;</c>
     /// </summary>
     public static class Texte

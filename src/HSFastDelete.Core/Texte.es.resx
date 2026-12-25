@@ -168,7 +168,7 @@ ruta ...		abre la ventana con estos archivos y carpetas;
 lista.fdel		abre una lista guardada.
 lista.fdel /auto	ejecuta la lista enseguida sin confirmación y cierra
 		la ventana después, p. ej. para el Programador de tareas.
-/lang:de|en|es|fr	idioma para este inicio.
+/lang:de|en|es|fr|zh-Hans	idioma para este inicio.
 
 Códigos de salida: 0 = sin errores, 1 = con errores, 2 = cancelado, 3 = lista no válida.
 
@@ -312,7 +312,7 @@ Opciones:
                       %LOCALAPPDATA%\HubeSoft\HS-FastDelete\Protokolle).
   /contextmenu:on     añadir "Eliminar con HS-FastDelete" al menú contextual
   /contextmenu:off    del Explorador, o quitarlo (usuario actual).
-  /lang:de|en|es|fr   idioma de los mensajes (predeterminado: el elegido en el
+  /lang:de|en|es|fr|zh-Hans   idioma de los mensajes (predeterminado: el elegido en el
                       programa o, si no, el de Windows).
   /?                  esta ayuda.
 

@@ -31,7 +31,7 @@ Idioma
 Español, alemán, inglés y francés. En el primer inicio se usa el idioma de
 Windows (otros idiomas: inglés); se cambia en el menú "Idioma". La elección vale
 también para la línea de comandos y para la entrada del menú contextual del
-Explorador. Para un solo inicio: /lang:de|en|es|fr.
+Explorador. Para un solo inicio: /lang:de|en|es|fr|zh-Hans.
 
 Manejo
 ------
@@ -92,7 +92,7 @@ Línea de comandos (sin ventana, para scripts):
   Otros modificadores: /readonly (eliminar también los archivos de solo
   lectura), /retry:<n> (tras errores, hasta n pasadas más, 0-100),
   /save:<archivo.fdel> (crear una lista sin eliminar), /nolog,
-  /lang:de|en|es|fr (idioma de esta llamada).
+  /lang:de|en|es|fr|zh-Hans (idioma de esta llamada).
   Los modificadores alemanes de versiones anteriores (/endgueltig, /ja,
   /ruhig, /papierkorb, /schreibschutz, /wiederholen, /speichern,
   /keinprotokoll, /kontextmenue:ein|aus) se siguen admitiendo.

@@ -1,6 +1,6 @@
 # HS-FastDelete
 
-[English](README.md) · [Deutsch](README.de.md) · **Español** · [Français](README.fr.md)
+[English](README.md) · [Deutsch](README.de.md) · **Español** · [Français](README.fr.md) · [简体中文](README.zh-Hans.md)
 
 Elimine archivos y carpetas en un instante: definitivamente o a la papelera.
 
@@ -21,7 +21,7 @@ HS-FastDelete (abreviado **HS-fDel**) elimina carpetas grandes con muchos archiv
 - **Registro** tras cada eliminación: entradas, resultado, inicio, fin y duración, todos los errores.
 - **Seguro:** los enlaces (uniones, enlaces simbólicos) se eliminan solo como enlace; su destino no se toca. Las unidades y las carpetas de Windows, de programas y de usuario están protegidas. El programa pide confirmación antes de eliminar definitivamente. Si no lo desea, desactívela en *Herramientas → Pedir confirmación antes de eliminar definitivamente*; la elección se recuerda. Si está elegido «A la papelera» y hay elementos en una unidad de red, se pregunta siempre.
 - **Se respeta la protección contra escritura:** los archivos de solo lectura (p. ej. en `.git\objects`) **no** se eliminan definitivamente de forma predeterminada: permanecen junto con sus carpetas, la entrada se considera «parcial» (no es un error) y el registro enumera cada uno de ellos. Para eliminarlos también, active *Herramientas → Eliminar archivos de solo lectura (quitar la protección)* (se recuerda) o use `/readonly`.
-- **Cuatro idiomas:** español, alemán, inglés y francés; en el primer inicio como Windows (si no, inglés), modificable en el menú *Idioma*; también en la instalación, la línea de comandos y el menú contextual del Explorador
+- **Cinco idiomas:** español, alemán, inglés, francés y chino simplificado; en el primer inicio como Windows (si no, inglés), modificable en el menú *Idioma*; también en la instalación, la línea de comandos y el menú contextual del Explorador
 - Apariencia clara y oscura (de forma predeterminada sigue a Windows), temas de contraste de Windows
 - Accesible: contraste mínimo según WCAG 2.1 AA, la letra sigue el tamaño de texto de Windows, manejo completo con el teclado, mensajes de estado para lectores de pantalla
 - Programa de 64 bits, no hace falta instalar ningún entorno de ejecución
@@ -109,7 +109,7 @@ HS-fDel.exe /contextmenu:on | /contextmenu:off
 | `/save:<archivo.fdel>` | guardar rutas y opciones como lista sin eliminar |
 | `/nolog` | no escribir registro |
 | `/contextmenu:on\|off` | añadir o quitar el menú contextual del Explorador para el usuario actual |
-| `/lang:de\|en\|es\|fr` | idioma de esta llamada (también para `HS-FastDelete.exe`) |
+| `/lang:de\|en\|es\|fr\|zh-Hans` | idioma de esta llamada (también para `HS-FastDelete.exe`) |
 
 Sin `/lang` se aplica el idioma elegido en el programa y, si no, el de Windows. Los modificadores alemanes de versiones anteriores (`/endgueltig`, `/ja`, `/ruhig`, `/papierkorb`, `/schreibschutz`, `/wiederholen`, `/speichern`, `/keinprotokoll`, `/kontextmenue:ein|aus`) se siguen admitiendo: los scripts y tareas programadas existentes funcionan sin cambios.
 
@@ -128,7 +128,7 @@ Requisito: Windows 10 u 11 (64 bits). El .NET Framework 4.8 necesario forma part
 
 | Archivo | Descripción |
 |---|---|
-| `HS-FastDelete_Setup.exe` | Programa de instalación (recomendado), en cuatro idiomas. Instala para el usuario actual sin permisos de administrador, añade si lo desea el menú contextual del Explorador y abre las listas `*.fdel` con doble clic; se desinstala en *Configuración › Aplicaciones*. |
+| `HS-FastDelete_Setup.exe` | Programa de instalación (recomendado), en cinco idiomas. Instala para el usuario actual sin permisos de administrador, añade si lo desea el menú contextual del Explorador y abre las listas `*.fdel` con doble clic; se desinstala en *Configuración › Aplicaciones*. |
 | `HS-FastDelete.zip` | Versión portátil: descomprima e inicie `HS-FastDelete.exe`. Menú contextual en *Herramientas › Añadir al menú contextual del Explorador*. |
 
 Los archivos están en [Releases](../../releases).

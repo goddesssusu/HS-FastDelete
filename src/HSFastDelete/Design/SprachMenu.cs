@@ -7,7 +7,7 @@ using System.Windows.Forms;
 namespace HubeSoft.Design
 {
     /// <summary>
-    /// Menü „Sprache“ mit „wie Windows“ und den vier Sprachen (jeweils im Eigennamen).
+    /// Menü „Sprache“ mit „wie Windows“ und den unterstützten Sprachen (jeweils im Eigennamen).
     /// Nach der Wahl ist <see cref="Sprache"/> bereits umgestellt; das Programm setzt dann seine Texte neu
     /// (dabei <see cref="TexteSetzen"/> aufrufen) und speichert <see cref="Sprache.Wahl"/>.
     /// </summary>

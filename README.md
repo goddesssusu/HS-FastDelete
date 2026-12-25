@@ -1,6 +1,6 @@
 # HS-FastDelete
 
-**English** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md)
+**English** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [简体中文](README.zh-Hans.md)
 
 Delete files and folders in a flash – permanently or to the Recycle Bin.
 
@@ -21,7 +21,7 @@ HS-FastDelete (**HS-fDel** for short) deletes large folders with many files seve
 - **Log** after every deletion: entries, results, start, end and duration, all errors.
 - **Safe:** links (junctions, symbolic links) are only removed as links – their target stays untouched. Drives, the Windows, program and user folders are protected. The program asks before deleting permanently. If you do not want that, switch it off under *Extras → Ask before deleting permanently*; the choice is remembered. If “To Recycle Bin” is selected and items are on a network drive, you are always asked anyway.
 - **Write protection is respected:** read-only files (for example in `.git\objects`) are **not** deleted permanently by default – they stay together with their folders, the entry counts as “partial” (not an error), and the log lists each of these files. To delete them too, switch on *Extras → Delete read-only files (remove write protection)* (remembered) or use `/readonly`.
-- **Four languages:** English, German, Spanish and French – like Windows on first start (otherwise English), changeable in the *Language* menu; also for setup, command line and Explorer context menu
+- **Five languages:** English, German, Spanish, French and Simplified Chinese – like Windows on first start (otherwise English), changeable in the *Language* menu; also for setup, command line and Explorer context menu
 - Light and dark appearance (follows Windows by default), Windows contrast themes
 - Accessible: minimum contrast according to WCAG 2.1 AA, font follows the Windows text size, fully usable with the keyboard, status messages for screen readers
 - 64-bit program, no runtime installation required
@@ -109,7 +109,7 @@ HS-fDel.exe /contextmenu:on | /contextmenu:off
 | `/save:<file.fdel>` | save paths and options as a preset without deleting |
 | `/nolog` | write no log |
 | `/contextmenu:on\|off` | add or remove the Explorer context menu for the signed-in user |
-| `/lang:de\|en\|es\|fr` | language for this call (also for `HS-FastDelete.exe`) |
+| `/lang:de\|en\|es\|fr\|zh-Hans` | language for this call (also for `HS-FastDelete.exe`) |
 
 Without `/lang` the language chosen in the program applies, otherwise that of Windows. The German switches of earlier versions (`/endgueltig`, `/ja`, `/ruhig`, `/papierkorb`, `/schreibschutz`, `/wiederholen`, `/speichern`, `/keinprotokoll`, `/kontextmenue:ein|aus`) are still understood – existing scripts and scheduled tasks keep running unchanged.
 
@@ -128,7 +128,7 @@ Requirement: Windows 10 or 11 (64-bit). The required .NET Framework 4.8 is part 
 
 | File | Description |
 |---|---|
-| `HS-FastDelete_Setup.exe` | Installer (recommended), in four languages. Installs for the current user without administrator rights, adds the Explorer context menu if you wish, opens `*.fdel` presets by double-click; uninstall via *Settings › Apps*. |
+| `HS-FastDelete_Setup.exe` | Installer (recommended), in five languages. Installs for the current user without administrator rights, adds the Explorer context menu if you wish, opens `*.fdel` presets by double-click; uninstall via *Settings › Apps*. |
 | `HS-FastDelete.zip` | Portable version: unzip and start `HS-FastDelete.exe`. Context menu via *Extras › Add to the Explorer context menu*. |
 
 The files are available under [Releases](../../releases).

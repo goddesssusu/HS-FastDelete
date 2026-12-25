@@ -24,7 +24,7 @@ namespace HubeSoft.FastDelete
         {
             get
             {
-                const string repo = "https://github.com/Kassi65/HS-FastDelete";
+                const string repo = "https://github.com/goddesssusu/HS-FastDelete";
                 string code = HubeSoft.Design.Sprache.Aktiv;
                 return code == "en" ? repo + "#readme" : repo + "/blob/main/README." + code + ".md";
             }

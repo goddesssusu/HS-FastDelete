@@ -168,7 +168,7 @@ chemin ...		ouvre la fenêtre avec ces fichiers et dossiers ;
 préréglage.fdel	ouvre un préréglage enregistré.
 préréglage.fdel /auto	exécute aussitôt le préréglage sans confirmation puis
 		ferme la fenêtre – p. ex. pour le Planificateur de tâches.
-/lang:de|en|es|fr	langue pour ce démarrage.
+/lang:de|en|es|fr|zh-Hans	langue pour ce démarrage.
 
 Codes de sortie : 0 = sans erreur, 1 = avec erreurs, 2 = annulé, 3 = préréglage non valide.
 
@@ -312,7 +312,7 @@ Options :
                       %LOCALAPPDATA%\HubeSoft\HS-FastDelete\Protokolle).
   /contextmenu:on     ajouter "Supprimer avec HS-FastDelete" au menu contextuel
   /contextmenu:off    de l'Explorateur, ou le retirer (utilisateur actuel).
-  /lang:de|en|es|fr   langue des messages (par défaut : celle choisie dans le
+  /lang:de|en|es|fr|zh-Hans   langue des messages (par défaut : celle choisie dans le
                       programme, sinon celle de Windows).
   /?                  cette aide.
 

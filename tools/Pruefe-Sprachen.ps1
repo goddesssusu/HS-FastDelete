@@ -1,7 +1,7 @@
 ﻿#Requires -Version 5.1
 <#
   Prüft die Texte des Programms:
-    - Jede <Name>.resx (Englisch) hat <Name>.de.resx, .es.resx und .fr.resx mit denselben Schlüsseln.
+    - Jede <Name>.resx (Englisch) hat <Name>.de.resx, .es.resx, .fr.resx und .zh-Hans.resx mit denselben Schlüsseln.
     - Die Platzhalter {0}, {1} … stimmen in allen Sprachen überein, kein Text ist leer.
     - Jeder im Code verwendete Schlüssel (T("…"), F("…")) ist vorhanden.
   Hinweis (kein Fehler): Schlüssel, die im Code nirgends vorkommen.
@@ -29,14 +29,14 @@ $design = Join-Path $Wurzel '..\design'
 if (Test-Path -LiteralPath $design) { $quellen += $design }
 
 $dateien = Get-ChildItem -LiteralPath $quellen -Recurse -File | Where-Object { $_.FullName -notmatch $ohne }
-$neutral = $dateien | Where-Object { $_.Name -like '*.resx' -and $_.Name -notmatch '\.(de|es|fr)\.resx$' }
+$neutral = $dateien | Where-Object { $_.Name -like '*.resx' -and $_.Name -notmatch '\.(de|es|fr|zh-Hans)\.resx$' }
 if (-not $neutral) { throw "Keine .resx-Dateien unter '$Wurzel' gefunden." }
 
 $alle = @{}
 foreach ($datei in $neutral) {
     $en = Get-Texte $datei.FullName
     foreach ($k in $en.Keys) { $alle[$k] = $datei.Name }
-    foreach ($sprache in 'de', 'es', 'fr') {
+    foreach ($sprache in 'de', 'es', 'fr', 'zh-Hans') {
         $pfad = $datei.FullName -replace '\.resx$', ".$sprache.resx"
         if (-not (Test-Path -LiteralPath $pfad)) { $fehler.Add("$($datei.Name): Datei für '$sprache' fehlt."); continue }
         $andere = Get-Texte $pfad
@@ -70,4 +70,4 @@ if ($fehler.Count) {
     $fehler | Sort-Object -Unique | ForEach-Object { Write-Host $_ -ForegroundColor Red }
     throw "Sprachprüfung fehlgeschlagen ($($fehler.Count) Fehler)."
 }
-Write-Host "Sprachen geprüft: $($alle.Count) Texte in de, en, es, fr."
+Write-Host "Sprachen geprüft: $($alle.Count) Texte in de, en, es, fr, zh-Hans."

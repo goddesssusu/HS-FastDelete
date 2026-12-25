@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Überblick
 
-HS-FastDelete, kurz HS-fDel (Hersteller: HubeSoft, https://hubesoft.de; MIT-Lizenz), löscht Dateien und Ordnerbäume deutlich schneller als der Windows-Explorer – endgültig oder in den Papierkorb (Netzlaufwerke und Wechseldatenträger nur endgültig). Bedienung per Oberfläche, Befehlszeile und Explorer-Kontextmenü. Aufbau, Design und Auslieferung folgen dem HubeSoft-Design aus `D:\Claude\HS-CoopDesign` (Richtlinien: `DESIGN.md` dort) und der Struktur von HS-Backup (`D:\Claude\HS-Backup`: Core/Oberfläche/Befehlszeile/Tests). Öffentliches GitHub-Repository `Kassi65/HS-FastDelete`; Commits mit der GitHub-noreply-Adresse, nicht der privaten E-Mail. Das Design-Repository HS-CoopDesign ist privat und wird nirgends öffentlich verlinkt.
+HS-FastDelete, kurz HS-fDel (Hersteller: HubeSoft, https://hubesoft.de; MIT-Lizenz), löscht Dateien und Ordnerbäume deutlich schneller als der Windows-Explorer – endgültig oder in den Papierkorb (Netzlaufwerke und Wechseldatenträger nur endgültig). Bedienung per Oberfläche, Befehlszeile und Explorer-Kontextmenü. Aufbau, Design und Auslieferung folgen dem HubeSoft-Design aus `D:\Claude\HS-CoopDesign` (Richtlinien: `DESIGN.md` dort) und der Struktur von HS-Backup (`D:\Claude\HS-Backup`: Core/Oberfläche/Befehlszeile/Tests). Öffentliches Upstream-Repository `Kassi65/HS-FastDelete`, Benutzer-Fork `goddesssusu/HS-FastDelete`; Commits mit der GitHub-noreply-Adresse, nicht der privaten E-Mail. Das Design-Repository HS-CoopDesign ist privat und wird nirgends öffentlich verlinkt.
 
 - C# für **.NET Framework 4.8**, `PlatformTarget x64`, SDK-Projektformat, `LangVersion latest`. Version, Hersteller, Copyright und Lizenz stehen nur in `src\Directory.Build.props`.
 - `src\HSFastDelete.Core\` – `HSFastDelete.Core.dll` ohne UI (Typen `public`, `InternalsVisibleTo` für die Tests, `AllowUnsafeBlocks`):
@@ -28,8 +28,8 @@ HS-FastDelete, kurz HS-fDel (Hersteller: HubeSoft, https://hubesoft.de; MIT-Lize
 
 ## Sprachen
 
-- Deutsch, Englisch, Spanisch, Französisch. Texte nur in `src\HSFastDelete.Core\Texte.resx` (Englisch, neutral) und `.de/.es/.fr.resx`, Zugriff über `T("Schlüssel")` bzw. `F("Schlüssel", …)`. Keine festen Texte im Code. `tools\Pruefe-Sprachen.ps1` (läuft in `build.ps1`) prüft Schlüssel und Platzhalter; Tastenkürzel je Sprache eindeutig halten.
-- Sprachwahl: `Design\Sprache.cs` (aus HS-CoopDesign, in `Core` mitübersetzt). Reihenfolge: `/lang:de|en|es|fr`, sonst `Sprache=` in `einstellungen.ini`, sonst Windows-Anzeigesprache, sonst Englisch.
+- Deutsch, Englisch, Spanisch, Französisch, vereinfachtes Chinesisch. Texte nur in `src\HSFastDelete.Core\Texte.resx` (Englisch, neutral) und `.de/.es/.fr/.zh-Hans.resx`, Zugriff über `T("Schlüssel")` bzw. `F("Schlüssel", …)`. Keine festen Texte im Code. `tools\Pruefe-Sprachen.ps1` (läuft in `build.ps1`) prüft Schlüssel und Platzhalter; Tastenkürzel je Sprache eindeutig halten.
+- Sprachwahl: `Design\Sprache.cs` (aus HS-CoopDesign, in `Core` mitübersetzt). Reihenfolge: `/lang:de|en|es|fr|zh-Hans`, sonst `Sprache=` in `einstellungen.ini`, sonst Windows-Anzeigesprache, sonst Englisch.
 - Sprachwechsel im laufenden Programm: `MainForm.ApplyTexts()` setzt alle Texte neu. Darum Ergebnis- und Statustexte als `Func<string>` halten (`EntryResult.Text`, `DeleteError.Message`, `ItemResult.Error`, `SetStatus`), nicht als fertige Zeichenkette. Während eines Laufs ist das Menü „Sprache“ gesperrt. `ExplorerIntegration.UpdateMenuText()` schreibt dann den Text eines vorhandenen Kontextmenü-Eintrags (nur HKCU) neu.
 - Installer: Sprachen und eigene Texte in `[Languages]`/`[CustomMessages]`; `MenuText` muss zu `Menue_Kontext` in den Texten passen.
 - Dateiformate (`.fdel`-Schlüssel, `einstellungen.ini`) sind in allen Sprachen gleich.

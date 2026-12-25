@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App_Beschreibung" xml:space="preserve"><value>快速删除文件和文件夹——永久删除或移入回收站</value></data>
+  <data name="Menuezeile" xml:space="preserve"><value>菜单栏</value></data>
+  <data name="Menu_Datei" xml:space="preserve"><value>文件(&amp;F)</value></data>
+  <data name="Menu_Darstellung" xml:space="preserve"><value>外观(&amp;A)</value></data>
+  <data name="Menu_Sprache" xml:space="preserve"><value>语言(&amp;L)</value></data>
+  <data name="Menu_Extras" xml:space="preserve"><value>工具(&amp;X)</value></data>
+  <data name="Menu_Hilfe" xml:space="preserve"><value>帮助(&amp;H)</value></data>
+  <data name="Menu_Neu" xml:space="preserve"><value>新建(&amp;N)</value></data>
+  <data name="Menu_Oeffnen" xml:space="preserve"><value>打开预设(&amp;O)…</value></data>
+  <data name="Menu_Speichern" xml:space="preserve"><value>保存预设(&amp;S)</value></data>
+  <data name="Menu_SpeichernUnter" xml:space="preserve"><value>预设另存为(&amp;A)…</value></data>
+  <data name="Menu_Dateien" xml:space="preserve"><value>添加文件(&amp;I)…</value></data>
+  <data name="Menu_Ordner" xml:space="preserve"><value>添加文件夹(&amp;F)…</value></data>
+  <data name="Menu_Leeren" xml:space="preserve"><value>清空列表(&amp;L)</value></data>
+  <data name="Menu_Protokollordner" xml:space="preserve"><value>打开日志文件夹(&amp;G)</value></data>
+  <data name="Menu_Beenden" xml:space="preserve"><value>退出(&amp;X)</value></data>
+  <data name="Menu_Nachfragen" xml:space="preserve"><value>永久删除前确认(&amp;K)</value></data>
+  <data name="Menu_Schreibschutz" xml:space="preserve"><value>删除只读文件（移除只读属性）(&amp;R)</value></data>
+  <data name="Menu_Explorer" xml:space="preserve"><value>添加到资源管理器右键菜单(&amp;E)</value></data>
+  <data name="Menu_Aufgabe" xml:space="preserve"><value>复制任务计划程序命令(&amp;T)</value></data>
+  <data name="Menu_Befehlszeile" xml:space="preserve"><value>命令行与自动化(&amp;L)…</value></data>
+  <data name="Menu_Webseite" xml:space="preserve"><value>程序主页(&amp;W)</value></data>
+  <data name="Menu_Readme" xml:space="preserve"><value>GitHub 项目说明(&amp;G)</value></data>
+  <data name="Menu_Ueber" xml:space="preserve"><value>关于 {0}(&amp;A)…</value></data>
+  <data name="Karte_Elemente" xml:space="preserve"><value>待删除项目</value></data>
+  <data name="Knopf_Dateien" xml:space="preserve"><value>添加文件(&amp;I)…</value></data>
+  <data name="Knopf_Ordner" xml:space="preserve"><value>添加文件夹(&amp;F)…</value></data>
+  <data name="Knopf_Entfernen" xml:space="preserve"><value>移除所选项(&amp;R)</value></data>
+  <data name="Spalte_Pfad" xml:space="preserve"><value>路径</value></data>
+  <data name="Spalte_Art" xml:space="preserve"><value>类型</value></data>
+  <data name="Spalte_Ergebnis" xml:space="preserve"><value>结果</value></data>
+  <data name="Liste_Info" xml:space="preserve"><value>此处列出待删除的文件和文件夹及处理结果。按 Del 可从列表移除所选项。</value></data>
+  <data name="Ablage_Haupt" xml:space="preserve"><value>将文件和文件夹拖到此处</value></data>
+  <data name="Ablage_Unter" xml:space="preserve"><value>或单击此处选择文件夹</value></data>
+  <data name="Ablage_Name" xml:space="preserve"><value>添加文件夹，或将文件和文件夹拖到此处</value></data>
+  <data name="Feld_Loeschart" xml:space="preserve"><value>删除方式：</value></data>
+  <data name="Wahl_Papierkorb" xml:space="preserve"><value>移入回收站(&amp;B)</value></data>
+  <data name="Wahl_Endgueltig" xml:space="preserve"><value>永久删除(&amp;P)</value></data>
+  <data name="Feld_Gleichzeitig" xml:space="preserve"><value>并行线程(&amp;T)：</value></data>
+  <data name="Name_Gleichzeitig" xml:space="preserve"><value>线程</value></data>
+  <data name="Wahl_Automatisch" xml:space="preserve"><value>自动</value></data>
+  <data name="Hinweis_Threads" xml:space="preserve"><value>永久删除时使用的线程数；自动模式会根据驱动器调整</value></data>
+  <data name="Feld_Wiederholen" xml:space="preserve"><value>重试次数(&amp;R)：</value></data>
+  <data name="Name_Wiederholen" xml:space="preserve"><value>重试次数</value></data>
+  <data name="Hinweis_Wiederholen" xml:space="preserve"><value>发生错误后继续尝试，直到没有错误（0 = 不重试，最多 100 次）</value></data>
+  <data name="Feld_Danach" xml:space="preserve"><value>完成后：</value></data>
+  <data name="Option_Schliessen" xml:space="preserve"><value>无错误删除完成后关闭窗口(&amp;C)</value></data>
+  <data name="Info_Endgueltig" xml:space="preserve"><value>绕过回收站，无法撤销。网络驱动器上只能使用此方式。</value></data>
+  <data name="Info_Schliessen" xml:space="preserve"><value>所有项目均无错误删除后关闭窗口</value></data>
+  <data name="Knopf_Protokoll" xml:space="preserve"><value>查看日志(&amp;L)</value></data>
+  <data name="Info_Protokoll" xml:space="preserve"><value>打开上次删除操作的日志</value></data>
+  <data name="Knopf_Loeschen" xml:space="preserve"><value>删除(&amp;D)</value></data>
+  <data name="Knopf_Abbrechen" xml:space="preserve"><value>取消(&amp;C)</value></data>
+  <data name="Name_AktuellerOrdner" xml:space="preserve"><value>当前文件夹</value></data>
+  <data name="Name_Fortschritt" xml:space="preserve"><value>进度</value></data>
+  <data name="Status_Bereit" xml:space="preserve"><value>就绪。</value></data>
+  <data name="Titel_Vorgabe" xml:space="preserve"><value>预设：{0}</value></data>
+  <data name="Titel_VorgabeGeaendert" xml:space="preserve"><value>预设：{0}（已更改）</value></data>
+  <data name="Vorgabe_NichtOeffnen" xml:space="preserve"><value>无法打开预设：
+{0}
+
+{1}</value></data>
+  <data name="Status_VorgabeGeoeffnet" xml:space="preserve"><value>已打开预设“{0}”。</value></data>
+  <data name="Status_VorgabeGespeichert" xml:space="preserve"><value>已保存预设“{0}”。</value></data>
+  <data name="Dialog_VorgabeOeffnen" xml:space="preserve"><value>打开预设</value></data>
+  <data name="Dialog_VorgabeSpeichern" xml:space="preserve"><value>保存预设</value></data>
+  <data name="Datei_Vorschlag" xml:space="preserve"><value>清理任务.fdel</value></data>
+  <data name="Liste_LeerSpeichern" xml:space="preserve"><value>列表为空，没有内容可保存。</value></data>
+  <data name="Vorgabe_NichtSpeichern" xml:space="preserve"><value>无法保存预设：
+{0}</value></data>
+  <data name="Frage_Aenderungen" xml:space="preserve"><value>预设“{0}”已更改。是否保存更改？</value></data>
+  <data name="Aufgabe_Text" xml:space="preserve"><value>命令已复制到剪贴板：
+
+{0}
+
+在 Windows 任务计划程序中（“创建基本任务” › 操作“启动程序”），将第一组引号中的内容填入“程序或脚本”，其余内容填入“添加参数”。
+
+如需运行时显示窗口：HS-FastDelete.exe "&lt;预设文件&gt;" /auto</value></data>
+  <data name="Aufgabe_Titel" xml:space="preserve"><value>{0} – 任务计划程序</value></data>
+  <data name="Dialog_Dateien" xml:space="preserve"><value>选择要删除的文件</value></data>
+  <data name="Dialog_Ordner" xml:space="preserve"><value>选择要删除的文件夹（包括其中的内容）</value></data>
+  <data name="Art_Muster" xml:space="preserve"><value>匹配项</value></data>
+  <data name="Art_NichtVorhanden" xml:space="preserve"><value>不存在</value></data>
+  <data name="Art_Ordner" xml:space="preserve"><value>文件夹</value></data>
+  <data name="Art_Datei" xml:space="preserve"><value>文件</value></data>
+  <data name="Art_Verknuepfung" xml:space="preserve"><value>链接</value></data>
+  <data name="Art_VerknuepfterOrdner" xml:space="preserve"><value>链接文件夹</value></data>
+  <data name="Laufwerk_Netz" xml:space="preserve"><value>{0} · 网络驱动器</value></data>
+  <data name="Laufwerk_Wechsel" xml:space="preserve"><value>{0} · 可移动驱动器</value></data>
+  <data name="Meldung_Geschuetzt" xml:space="preserve"><value>以下项目受保护，不会被删除：</value></data>
+  <data name="Status_NichtGefunden" xml:space="preserve"><value>未找到：{0}</value></data>
+  <data name="Status_MehrereNichtGefunden" xml:space="preserve"><value>未找到 {0} 个项目。</value></data>
+  <data name="Ein_Eintrag" xml:space="preserve"><value>1 个项目</value></data>
+  <data name="Anzahl_Eintraege" xml:space="preserve"><value>{0:N0} 个项目</value></data>
+  <data name="Hinweis_Wiederherstellbar" xml:space="preserve"><value>可从回收站还原</value></data>
+  <data name="Hinweis_Unwiderruflich" xml:space="preserve"><value>无法撤销</value></data>
+  <data name="Hinweis_OhneRueckfrage" xml:space="preserve"><value>无法撤销——不会再次确认（“工具”菜单）</value></data>
+  <data name="Hinweis_EinNurEndgueltig" xml:space="preserve"><value>有 1 个项目位于网络或可移动驱动器上，只能永久删除</value></data>
+  <data name="Hinweis_NurEndgueltig" xml:space="preserve"><value>有 {0} 个项目位于网络或可移动驱动器上，只能永久删除</value></data>
+  <data name="Hinweis_KeinPapierkorb" xml:space="preserve"><value>网络驱动器和可移动驱动器没有回收站</value></data>
+  <data name="Status_Nachfragen" xml:space="preserve"><value>永久删除前会再次确认。</value></data>
+  <data name="Status_OhneRueckfrage" xml:space="preserve"><value>现在开始永久删除，不再确认。</value></data>
+  <data name="Status_SchreibschutzAn" xml:space="preserve"><value>永久删除时也会删除只读文件（先移除只读属性）。</value></data>
+  <data name="Status_SchreibschutzAus" xml:space="preserve"><value>永久删除时会保留只读文件，并将其列在日志中。</value></data>
+  <data name="Cli_Titel" xml:space="preserve"><value>{0}.exe – 命令行与自动化</value></data>
+  <data name="Cli_ImFenster" xml:space="preserve"><value>在窗口中运行并在完成后关闭：
+  HS-FastDelete.exe &lt;预设文件.fdel&gt; /auto</value></data>
+  <data name="Status_Abbruch" xml:space="preserve"><value>正在取消…</value></data>
+  <data name="Status_Wartet" xml:space="preserve"><value>等待中</value></data>
+  <data name="Status_Laeuft" xml:space="preserve"><value>正在删除…</value></data>
+  <data name="Status_WirdGeloescht" xml:space="preserve"><value>正在删除…</value></data>
+  <data name="Aufruf_Automatisch" xml:space="preserve"><value>自动运行（预设）</value></data>
+  <data name="Aufruf_Explorer" xml:space="preserve"><value>资源管理器右键菜单</value></data>
+  <data name="Aufruf_Fenster" xml:space="preserve"><value>窗口</value></data>
+  <data name="Aufruf_Befehlszeile" xml:space="preserve"><value>命令行</value></data>
+  <data name="Fehler_Zeile" xml:space="preserve"><value>错误：{0}</value></data>
+  <data name="Fehler_Weitere" xml:space="preserve"><value>错误：{0}（另有 {1} 个，请查看日志）</value></data>
+  <data name="Status_ProtokollFehlt" xml:space="preserve"><value>无法写入日志。</value></data>
+  <data name="Durchlauf" xml:space="preserve"><value>第 {0} 轮：</value></data>
+  <data name="Fortschritt_Papierkorb" xml:space="preserve"><value>回收站：{0}/{1} 个项目</value></data>
+  <data name="Fortschritt_Geloescht" xml:space="preserve"><value>已删除 {0} 个文件和 {1} 个文件夹（{2}）</value></data>
+  <data name="Fortschritt_Fehler" xml:space="preserve"><value>，{0} 个错误</value></data>
+  <data name="Frage_EinOhnePapierkorb" xml:space="preserve"><value>此项目位于网络或可移动驱动器上，该位置没有回收站。</value></data>
+  <data name="Frage_MehrereOhnePapierkorb" xml:space="preserve"><value>有 {0} 个项目位于网络或可移动驱动器上，这些位置没有回收站。</value></data>
+  <data name="Frage_EinEndgueltig" xml:space="preserve"><value>要永久删除吗？</value></data>
+  <data name="Frage_MehrereEndgueltig" xml:space="preserve"><value>要永久删除这 {0} 个项目吗？</value></data>
+  <data name="Frage_Weitere" xml:space="preserve"><value>…以及另外 {0} 个</value></data>
+  <data name="Frage_Unwiderruflich" xml:space="preserve"><value>此操作无法撤销。</value></data>
+  <data name="Frage_Abschaltbar" xml:space="preserve"><value>（可在“工具”菜单中关闭此确认。）</value></data>
+  <data name="Frage_Titel" xml:space="preserve"><value>{0} – 永久删除</value></data>
+  <data name="Status_KeinProtokoll" xml:space="preserve"><value>尚无日志。</value></data>
+  <data name="Protokoll_NichtOeffnen" xml:space="preserve"><value>无法打开日志：
+{0}
+
+{1}</value></data>
+  <data name="Status_KontextEntfernt" xml:space="preserve"><value>已从资源管理器右键菜单中移除该项目。</value></data>
+  <data name="Status_KontextEingetragen" xml:space="preserve"><value>已将“{0}”添加到资源管理器右键菜单（Windows 11：位于“显示更多选项”中）。</value></data>
+  <data name="Kontext_Fehler" xml:space="preserve"><value>无法更改右键菜单项目：
+{0}</value></data>
+  <data name="Ueber_Text" xml:space="preserve"><value>{0} 版本 {1}（64 位）
+{2}
+
+{3}
+许可证文本请参阅 LICENSE.txt。
+
+程序主页：{4}
+项目说明：{5}
+
+现在在浏览器中打开程序主页吗？</value></data>
+  <data name="Ueber_Titel" xml:space="preserve"><value>关于 {0}</value></data>
+  <data name="Fehler_Browser" xml:space="preserve"><value>无法打开浏览器：
+{0}
+
+地址：{1}</value></data>
+  <data name="Hilfe_Titel" xml:space="preserve"><value>{0} – 帮助</value></data>
+  <data name="Hilfe_Text" xml:space="preserve"><value>用法：HS-FastDelete.exe [路径 ...]
+      HS-FastDelete.exe 预设文件.fdel [/auto]
+
+不带参数    打开上次使用的预设（如果有）。
+路径 ...    使用这些文件和文件夹打开窗口；单击“删除”之前不会删除任何内容。
+预设文件.fdel    打开已保存的预设。
+预设文件.fdel /auto    立即执行预设，不再确认，然后关闭窗口（例如用于 Windows 任务计划程序）。
+/lang:de|en|es|fr|zh-Hans    指定此次启动使用的语言。
+
+退出代码：0 = 无错误，1 = 有错误，2 = 已取消，3 = 预设无效。
+
+脚本如需无窗口运行，请使用命令行：
+HS-fDel.exe &lt;路径&gt; [/permanent] [/yes] …（帮助：HS-fDel.exe /?）</value></data>
+  <data name="Vorgabe_NichtGefunden" xml:space="preserve"><value>找不到预设“{0}”。</value></data>
+  <data name="Auto_BrauchtVorgabe" xml:space="preserve"><value>/auto 需要指定预设文件（*.fdel）。</value></data>
+  <data name="Menue_Kontext" xml:space="preserve"><value>使用 HS-FastDelete 删除</value></data>
+  <data name="Einheiten" xml:space="preserve"><value>字节|KB|MB|GB|TB</value></data>
+  <data name="Rate_Elemente" xml:space="preserve"><value>{0} 个项目/秒</value></data>
+  <data name="Sum_EinElement" xml:space="preserve"><value>已将 {0} 个项目移入回收站</value></data>
+  <data name="Sum_Elemente" xml:space="preserve"><value>已将 {0} 个项目移入回收站</value></data>
+  <data name="Sum_Endgueltig" xml:space="preserve"><value>已永久删除 {0} 个{1}和 {2} 个{3}（{4}）</value></data>
+  <data name="Wort_Datei" xml:space="preserve"><value>文件</value></data>
+  <data name="Wort_Dateien" xml:space="preserve"><value>文件</value></data>
+  <data name="Wort_EinOrdner" xml:space="preserve"><value>文件夹</value></data>
+  <data name="Wort_Ordner" xml:space="preserve"><value>文件夹</value></data>
+  <data name="Sum_EineGeschuetzte" xml:space="preserve"><value>有 {0} 个只读文件未删除</value></data>
+  <data name="Sum_Geschuetzte" xml:space="preserve"><value>有 {0} 个只读文件未删除</value></data>
+  <data name="Sum_EinFehlend" xml:space="preserve"><value>有 {0} 个项目不存在</value></data>
+  <data name="Sum_Fehlend" xml:space="preserve"><value>有 {0} 个项目不存在</value></data>
+  <data name="Sum_EinFehler" xml:space="preserve"><value>有 {0} 个错误</value></data>
+  <data name="Sum_Fehler" xml:space="preserve"><value>有 {0} 个错误</value></data>
+  <data name="Sum_Nichts" xml:space="preserve"><value>没有删除任何内容</value></data>
+  <data name="Sum_In" xml:space="preserve"><value>{0}，用时 {1}。</value></data>
+  <data name="Sum_InDurchlaeufen" xml:space="preserve"><value>{0}，用时 {1}（共 {2} 轮）。</value></data>
+  <data name="Sum_Abgebrochen" xml:space="preserve"><value>已取消。{0}</value></data>
+  <data name="Log_Titel" xml:space="preserve"><value>{0} {1} – 日志</value></data>
+  <data name="Log_Vorgabe" xml:space="preserve"><value>预设</value></data>
+  <data name="Log_Keine" xml:space="preserve"><value>（无）</value></data>
+  <data name="Log_Aufruf" xml:space="preserve"><value>启动来源</value></data>
+  <data name="Log_Loeschart" xml:space="preserve"><value>删除方式</value></data>
+  <data name="Modus_Endgueltig" xml:space="preserve"><value>永久删除</value></data>
+  <data name="Modus_Papierkorb" xml:space="preserve"><value>移入回收站</value></data>
+  <data name="Log_Schreibschutz" xml:space="preserve"><value>只读</value></data>
+  <data name="Log_SchutzAufheben" xml:space="preserve"><value>移除只读属性并删除文件</value></data>
+  <data name="Log_SchutzBleibt" xml:space="preserve"><value>保留只读文件</value></data>
+  <data name="Log_Gestartet" xml:space="preserve"><value>开始时间</value></data>
+  <data name="Log_Beendet" xml:space="preserve"><value>结束时间</value></data>
+  <data name="Log_Dauer" xml:space="preserve"><value>耗时</value></data>
+  <data name="Log_Threads" xml:space="preserve"><value>线程</value></data>
+  <data name="Log_Durchlaeufe" xml:space="preserve"><value>执行轮数</value></data>
+  <data name="Log_DurchlaeufeWert" xml:space="preserve"><value>{0}（第一轮有 {1} 个错误，之后进行了重试）</value></data>
+  <data name="Log_Eintraege" xml:space="preserve"><value>项目：</value></data>
+  <data name="Log_Ergebnis" xml:space="preserve"><value>结果：{0}</value></data>
+  <data name="Log_Fehler" xml:space="preserve"><value>错误（{0}）：</value></data>
+  <data name="Log_FehlerGekuerzt" xml:space="preserve"><value>错误（共 {0} 个，显示前 {1} 个）：</value></data>
+  <data name="Log_Geschuetzte" xml:space="preserve"><value>只读文件（{0}）：</value></data>
+  <data name="Log_GeschuetzteGekuerzt" xml:space="preserve"><value>只读文件（共 {0} 个，显示前 {1} 个）：</value></data>
+  <data name="Log_Behalten" xml:space="preserve"><value>未删除（如需删除：在“工具”菜单中选择“删除只读文件”，或使用 /readonly）：</value></data>
+  <data name="Log_Geloescht" xml:space="preserve"><value>已移除只读属性并删除：</value></data>
+  <data name="Stat_Erledigt" xml:space="preserve"><value>已完成</value></data>
+  <data name="Stat_Uebersprungen" xml:space="preserve"><value>已跳过</value></data>
+  <data name="Stat_Abgebrochen" xml:space="preserve"><value>已取消</value></data>
+  <data name="Stat_Teilweise" xml:space="preserve"><value>部分完成</value></data>
+  <data name="Stat_Fehler" xml:space="preserve"><value>错误</value></data>
+  <data name="Job_NichtMehr" xml:space="preserve"><value>已不存在</value></data>
+  <data name="Job_ImDurchlauf" xml:space="preserve"><value>{0}（第 {1} 轮）</value></data>
+  <data name="Job_NichtVorhanden" xml:space="preserve"><value>不存在</value></data>
+  <data name="Job_Geschuetzt" xml:space="preserve"><value>受保护：{0}</value></data>
+  <data name="Job_KeinPapierkorb" xml:space="preserve"><value>网络驱动器和可移动驱动器没有回收站——请选择永久删除</value></data>
+  <data name="Job_Nichts" xml:space="preserve"><value>未删除任何内容</value></data>
+  <data name="Job_Abgebrochen" xml:space="preserve"><value>已取消</value></data>
+  <data name="Job_NichtBearbeitet" xml:space="preserve"><value>未处理</value></data>
+  <data name="Job_Papierkorb" xml:space="preserve"><value>已移入回收站</value></data>
+  <data name="Job_Endgueltig" xml:space="preserve"><value>已永久删除</value></data>
+  <data name="Job_Gemischt" xml:space="preserve"><value>已删除（部分项目移入回收站）</value></data>
+  <data name="Job_Elemente" xml:space="preserve"><value>{0} 个项目：{1}</value></data>
+  <data name="Err_Unvollstaendig" xml:space="preserve"><value>未能完全删除</value></data>
+  <data name="Err_KeinPapierkorbLaufwerk" xml:space="preserve"><value>此驱动器没有回收站。</value></data>
+  <data name="Err_NichtGefunden" xml:space="preserve"><value>找不到该项目。</value></data>
+  <data name="Err_NichtVerschoben" xml:space="preserve"><value>未能移入回收站</value></data>
+  <data name="Fortschritt_Windows" xml:space="preserve"><value>Windows 正在将项目移入回收站…</value></data>
+  <data name="Err_Status" xml:space="preserve"><value>错误 0x{0}</value></data>
+  <data name="Pfad_Leer" xml:space="preserve"><value>路径为空。</value></data>
+  <data name="Pfad_Ungueltig" xml:space="preserve"><value>路径无效（{0}）</value></data>
+  <data name="Pfad_Platzhalter" xml:space="preserve"><value>通配符只能用于路径的最后一部分：{0}</value></data>
+  <data name="Schutz_Wurzel" xml:space="preserve"><value>不能删除整个驱动器或共享目录。</value></data>
+  <data name="Schutz_Systemordner" xml:space="preserve"><value>“{0}”是 Windows 系统文件夹。</value></data>
+  <data name="Schutz_Konto" xml:space="preserve"><value>“{0}”是 Windows 或用户账户的受保护文件夹。</value></data>
+  <data name="Schutz_Baum" xml:space="preserve"><value>“{0}”位于受保护的系统文件夹（{1}）中。</value></data>
+  <data name="Kontext_ProgrammFehlt" xml:space="preserve"><value>找不到程序。</value></data>
+  <data name="Kontext_AlleBenutzer" xml:space="preserve"><value>此右键菜单项目是在为所有用户安装时创建的。只能通过重新安装（不选择“右键菜单”）或卸载来移除。</value></data>
+  <data name="Vorgabe_Filter" xml:space="preserve"><value>HS-FastDelete 预设 (*.fdel)|*.fdel|所有文件 (*.*)|*.*</value></data>
+  <data name="Vorgabe_Kopf1" xml:space="preserve"><value>HS-FastDelete 预设——每行一个路径（路径末尾可使用 * 和 ? 通配符）</value></data>
+  <data name="Vorgabe_Kopf2" xml:space="preserve"><value>运行：HS-fDel.exe "{0}" /yes 或 HS-FastDelete.exe "{0}" /auto</value></data>
+  <data name="Cli_Unbekannt" xml:space="preserve"><value>未知选项“{0}”。</value></data>
+  <data name="Cli_Parallel" xml:space="preserve"><value>/parallel 的值必须是 1 到 64 之间的数字，例如 /parallel:8。</value></data>
+  <data name="Cli_Retry" xml:space="preserve"><value>/retry 的值必须是 0 到 {0} 之间的数字，例如 /retry:3。</value></data>
+  <data name="Cli_Save" xml:space="preserve"><value>/save 后必须提供文件名，例如 /save:D:\Cleanup.fdel。</value></data>
+  <data name="Cli_Batch" xml:space="preserve"><value>/batch 的值必须是 16 到 1000000 之间的数字。</value></data>
+  <data name="Cli_Method" xml:space="preserve"><value>/method: 可选 NtRelativ、NtBeimSchliessen 或 Win32Pfad。</value></data>
+  <data name="Cli_Kontext" xml:space="preserve"><value>/contextmenu 后必须指定 :on 或 :off。</value></data>
+  <data name="Cli_PfadAngeben" xml:space="preserve"><value>请至少指定一个路径。</value></data>
+  <data name="Con_KeinePfade" xml:space="preserve"><value>预设中没有路径。</value></data>
+  <data name="Con_PlatzhalterLeer" xml:space="preserve"><value>通配符未匹配到任何内容。</value></data>
+  <data name="Con_NichtGefunden" xml:space="preserve"><value>{0}：未找到。</value></data>
+  <data name="Con_KeinPapierkorb" xml:space="preserve"><value>{0}：网络驱动器和可移动驱动器没有回收站。请使用 /permanent 永久删除。</value></data>
+  <data name="Con_Abgebrochen" xml:space="preserve"><value>已取消——没有删除任何内容。</value></data>
+  <data name="Con_Gespeichert" xml:space="preserve"><value>已保存预设：{0}</value></data>
+  <data name="Con_AusfuehrenMit" xml:space="preserve"><value>运行命令：{0}</value></data>
+  <data name="Con_NichtSpeichern" xml:space="preserve"><value>无法保存预设：{0}</value></data>
+  <data name="Con_Hilfe" xml:space="preserve"><value>帮助：{0}.exe /?</value></data>
+  <data name="Con_Eingetragen" xml:space="preserve"><value>已将“{0}”添加到资源管理器右键菜单。</value></data>
+  <data name="Con_Win11" xml:space="preserve"><value>Windows 11：位于“显示更多选项”中（Shift+F10）。</value></data>
+  <data name="Con_BrauchtJa" xml:space="preserve"><value>在无控制台模式下永久删除时必须指定 /yes。</value></data>
+  <data name="Con_Endgueltig" xml:space="preserve"><value>永久删除：</value></data>
+  <data name="Con_EndgueltigMehrere" xml:space="preserve"><value>永久删除（{0} 个项目）：</value></data>
+  <data name="Con_Frage" xml:space="preserve"><value>此操作无法撤销。继续吗？(y/n) </value></data>
+  <data name="Con_Ja" xml:space="preserve"><value>y|yes|是|是的</value></data>
+  <data name="Con_VorgabeZeile" xml:space="preserve"><value>预设：{0}（{1}）</value></data>
+  <data name="Con_WeitereFehler" xml:space="preserve"><value>……另有 {0} 个，请查看日志。</value></data>
+  <data name="Con_Protokoll" xml:space="preserve"><value>日志：{0}</value></data>
+  <data name="Con_Papierkorb" xml:space="preserve"><value>回收站：{0}/{1} - {2}</value></data>
+  <data name="Con_Fortschritt" xml:space="preserve"><value>已删除 {0} 个文件、{1} 个文件夹（{2}），{3} 个错误 - {4}</value></data>
+  <data name="Cli_Hilfe" xml:space="preserve"><value>用法：
+  HS-fDel.exe &lt;路径&gt; [&lt;路径&gt; ...] [选项]
+  HS-fDel.exe &lt;预设文件.fdel&gt; [&lt;路径&gt; ...] [选项]
+  HS-fDel.exe /contextmenu:on | /contextmenu:off
+
+  &lt;路径&gt;               文件或文件夹（包括其中的内容）；可指定多个。
+                       通配符 * 和 ? 只能出现在路径最后一部分（例如 C:\Temp\*.tmp）。
+  &lt;预设文件.fdel&gt;      已保存的预设（包含路径和选项，可在 HS-FastDelete 中创建，
+                       或通过 /save 创建），用于重复或定时删除。
+                       预设中不存在的路径会跳过（不算错误）。命令行选项会覆盖预设设置。
+
+选项：
+  /recycle             移入回收站（默认）。
+  /permanent           永久删除——网络驱动器和可移动驱动器上只能使用此方式。
+  /yes                 不再确认（用于脚本）。
+  /parallel:&lt;n&gt;        并行线程数，1-64（默认：自动）。
+  /readonly            同时删除只读文件（移除只读属性）。
+                       不指定此选项时会保留只读文件并将其列在日志中。
+  /retry:&lt;n&gt;           发生错误后最多再尝试 n 轮，直到没有错误（0-100，默认 0）。
+  /silent              不显示进度，只显示结果。
+  /save:&lt;文件.fdel&gt;    仅保存路径和选项为预设，不执行删除。
+  /nolog               不写入日志（默认日志目录：
+                       %LOCALAPPDATA%\HubeSoft\HS-FastDelete\Protokolle）。
+  /contextmenu:on      在资源管理器右键菜单中添加“使用 HS-FastDelete 删除”。
+  /contextmenu:off     移除该菜单项（仅对当前用户生效）。
+  /lang:de|en|es|fr|zh-Hans  指定消息语言（默认使用程序中选择的语言，
+                       否则跟随 Windows 显示语言）。
+  /?                   显示此帮助。
+
+选项前可以使用 / 或 -。包含空格的路径请用引号括起。
+旧版本的德语选项（/endgueltig、/ja、/ruhig 等）仍可使用。
+删除符号链接或目录联接时只会删除链接本身，不会触碰目标。不会删除驱动器或系统文件夹。
+
+退出代码：0 = 无错误，1 = 有错误，2 = 已取消（Ctrl+C 或选择“否”），
+          3 = 调用、路径或删除方式无效。
+
+示例：
+  HS-fDel.exe "D:\Projects\old"                       （移入回收站）
+  HS-fDel.exe D:\Build\obj D:\Build\bin /permanent /yes
+  HS-fDel.exe \\nas\data\temp /permanent
+  HS-fDel.exe D:\Build\obj D:\Temp\*.tmp /permanent /save:D:\Cleanup.fdel
+  HS-fDel.exe D:\Cleanup.fdel /yes /silent    （例如在 Windows 任务计划程序中运行）</value></data>
+</root>

@@ -168,7 +168,7 @@ Pfad ...		öffnet das Fenster mit diesen Dateien und Ordnern;
 Vorgabe.fdel	öffnet eine gespeicherte Vorgabe.
 Vorgabe.fdel /auto	führt die Vorgabe sofort ohne Rückfrage aus und schließt
 		das Fenster danach – z. B. für die Windows-Aufgabenplanung.
-/lang:de|en|es|fr	Sprache für diesen Start.
+/lang:de|en|es|fr|zh-Hans	Sprache für diesen Start.
 
 Exitcodes: 0 = fehlerfrei, 1 = mit Fehlern, 2 = abgebrochen, 3 = Vorgabe ungültig.
 
@@ -314,7 +314,7 @@ Optionen:
                       %LOCALAPPDATA%\HubeSoft\HS-FastDelete\Protokolle).
   /contextmenu:on     "Mit HS-FastDelete löschen" im Explorer-Kontextmenü eintragen
   /contextmenu:off    und wieder austragen (für den angemeldeten Benutzer).
-  /lang:de|en|es|fr   Sprache der Meldungen (Standard: wie im Programm gewählt,
+  /lang:de|en|es|fr|zh-Hans   Sprache der Meldungen (Standard: wie im Programm gewählt,
                       sonst wie Windows).
   /?                  diese Hilfe.
 

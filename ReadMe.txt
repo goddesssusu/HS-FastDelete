@@ -31,7 +31,7 @@ Language
 English, German, Spanish and French. On first start the Windows display
 language applies (other languages: English); change it in the "Language" menu.
 The choice also applies to the command line and to the entry in the Explorer
-context menu. For a single start: /lang:de|en|es|fr.
+context menu. For a single start: /lang:de|en|es|fr|zh-Hans.
 
 Usage
 -----
@@ -87,7 +87,7 @@ Command line (without a window, for scripts):
   HS-fDel.exe /contextmenu:on | /contextmenu:off
   Further switches: /readonly (delete read-only files too), /retry:<n> (after
   errors up to n further passes, 0-100), /save:<file.fdel> (create a preset
-  without deleting), /nolog, /lang:de|en|es|fr (language for this call).
+  without deleting), /nolog, /lang:de|en|es|fr|zh-Hans (language for this call).
   The German switches of earlier versions (/endgueltig, /ja, /ruhig,
   /papierkorb, /schreibschutz, /wiederholen, /speichern, /keinprotokoll,
   /kontextmenue:ein|aus) are still understood.

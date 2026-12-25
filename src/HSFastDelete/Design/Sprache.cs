@@ -10,8 +10,8 @@ using System.Threading;
 namespace HubeSoft.Design
 {
     /// <summary>
-    /// Aktive Sprache des Programms: Deutsch, Englisch, Spanisch oder Französisch. Ohne eigene Wahl gilt
-    /// die Anzeigesprache von Windows; ist sie keine der vier, gilt Englisch.
+    /// Aktive Sprache des Programms: Deutsch, Englisch, Spanisch, Französisch oder vereinfachtes Chinesisch.
+    /// Ohne eigene Wahl gilt die Anzeigesprache von Windows; ist sie nicht unterstützt, gilt Englisch.
     /// Texte werden immer ausdrücklich mit <see cref="UiKultur"/> geholt und Zahlen mit
     /// <see cref="Kultur"/> geschrieben – so wirkt ein Wechsel sofort und in jedem Thread.
     /// </summary>
@@ -27,6 +27,7 @@ namespace HubeSoft.Design
             new KeyValuePair<string, string>("en", "&English"),
             new KeyValuePair<string, string>("es", "Es&pañol"),
             new KeyValuePair<string, string>("fr", "&Français"),
+            new KeyValuePair<string, string>("zh-Hans", "简体中文"),
         };
 
         // Vor der ersten Umstellung gemerkt: So sah Windows beim Programmstart aus.
@@ -35,10 +36,10 @@ namespace HubeSoft.Design
 
         static Sprache() => Setzen(System);
 
-        /// <summary>Die Wahl des Benutzers: „system“, „de“, „en“, „es“ oder „fr“.</summary>
+        /// <summary>Die Wahl des Benutzers: „system“, „de“, „en“, „es“, „fr“ oder „zh-Hans“.</summary>
         public static string Wahl { get; private set; }
 
-        /// <summary>Die tatsächlich verwendete Sprache: „de“, „en“, „es“ oder „fr“.</summary>
+        /// <summary>Die tatsächlich verwendete Sprache: „de“, „en“, „es“, „fr“ oder „zh-Hans“.</summary>
         public static string Aktiv { get; private set; }
 
         /// <summary>Kultur zum Holen der Texte.</summary>
@@ -52,12 +53,13 @@ namespace HubeSoft.Design
         {
             string code = Kennung(wahl);
             Wahl = code ?? System;
-            Aktiv = code ?? Kennung(WindowsAnzeige.TwoLetterISOLanguageName) ?? "en";
+            Aktiv = code ?? Kennung(WindowsAnzeige.Name) ?? "en";
             UiKultur = CultureInfo.GetCultureInfo(Aktiv);
             // Passt die Windows-Region zur Sprache, gelten die Einstellungen des Benutzers
-            Kultur = WindowsFormat.TwoLetterISOLanguageName == Aktiv
+            string standardKultur = Aktiv == "de" ? "de-DE" : Aktiv == "es" ? "es-ES" : Aktiv == "fr" ? "fr-FR" : Aktiv == "zh-Hans" ? "zh-CN" : "en-US";
+            Kultur = Kennung(WindowsFormat.Name) == Aktiv
                 ? WindowsFormat
-                : CultureInfo.GetCultureInfo(Aktiv == "de" ? "de-DE" : Aktiv == "es" ? "es-ES" : Aktiv == "fr" ? "fr-FR" : "en-US");
+                : CultureInfo.GetCultureInfo(standardKultur);
 
             CultureInfo.DefaultThreadCurrentUICulture = UiKultur;
             CultureInfo.DefaultThreadCurrentCulture = Kultur;
@@ -66,7 +68,7 @@ namespace HubeSoft.Design
         }
 
         /// <summary>
-        /// Programmstart: wendet die gespeicherte Wahl an; der Startparameter <c>/lang:de|en|es|fr</c>
+        /// Programmstart: wendet die gespeicherte Wahl an; der Startparameter <c>/lang:de|en|es|fr|zh-Hans</c>
         /// hat Vorrang (ohne gespeichert zu werden). Liefert die übrigen Argumente.
         /// </summary>
         public static string[] Start(string[] args, string gespeichert)
@@ -83,7 +85,7 @@ namespace HubeSoft.Design
             return rest.ToArray();
         }
 
-        /// <summary>„/lang:fr“, „-lang:fr“ oder „--lang=fr“ → „fr“; sonst null.</summary>
+        /// <summary>„/lang:fr“, „-lang:fr“ oder „--lang=fr“ → Sprachkennung; sonst null.</summary>
         public static string AusSchalter(string argument)
         {
             if (string.IsNullOrEmpty(argument)) return null;
@@ -98,7 +100,10 @@ namespace HubeSoft.Design
         {
             if (wert == null) return null;
             string w = wert.Trim().ToLowerInvariant();
-            return w == "de" || w == "en" || w == "es" || w == "fr" ? w : null;
+            if (w == "zh" || w == "zh-cn" || w == "zh-sg" || w == "zh-hans" || w.StartsWith("zh-hans-", StringComparison.Ordinal))
+                return "zh-Hans";
+            if (w == "de" || w == "en" || w == "es" || w == "fr") return w;
+            return null;
         }
     }
 }

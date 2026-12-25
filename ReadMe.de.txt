@@ -32,7 +32,7 @@ Sprache
 Deutsch, Englisch, Spanisch und Französisch. Beim ersten Start gilt die
 Windows-Anzeigesprache (andere Sprachen: Englisch); umstellen im Menü
 "Sprache". Die Wahl gilt auch für die Befehlszeile und für den Eintrag im
-Explorer-Kontextmenü. Für einen einzelnen Start: /lang:de|en|es|fr.
+Explorer-Kontextmenü. Für einen einzelnen Start: /lang:de|en|es|fr|zh-Hans.
 
 Bedienung
 ---------
@@ -92,7 +92,7 @@ Befehlszeile (ohne Fenster, z. B. für Skripte):
   Weitere Schalter: /readonly (schreibgeschützte Dateien mitlöschen),
   /retry:<n> (nach Fehlern bis zu n weitere Durchläufe, 0-100),
   /save:<Datei.fdel> (Vorgabe anlegen, ohne zu löschen), /nolog,
-  /lang:de|en|es|fr (Sprache für diesen Aufruf).
+  /lang:de|en|es|fr|zh-Hans (Sprache für diesen Aufruf).
   Die deutschen Schalter früherer Versionen (/endgueltig, /ja, /ruhig,
   /papierkorb, /schreibschutz, /wiederholen, /speichern, /keinprotokoll,
   /kontextmenue:ein|aus) werden weiterhin verstanden.

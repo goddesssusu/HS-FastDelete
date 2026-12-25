@@ -33,7 +33,7 @@ Français, allemand, anglais et espagnol. Au premier démarrage, la langue
 d'affichage de Windows s'applique (autres langues : anglais) ; elle se change
 dans le menu "Langue". Le choix vaut aussi pour la ligne de commande et pour
 l'entrée du menu contextuel de l'Explorateur. Pour un seul démarrage :
-/lang:de|en|es|fr.
+/lang:de|en|es|fr|zh-Hans.
 
 Utilisation
 -----------
@@ -96,7 +96,7 @@ Ligne de commande (sans fenêtre, pour les scripts) :
   Autres commutateurs : /readonly (supprimer aussi les fichiers en lecture
   seule), /retry:<n> (après des erreurs, jusqu'à n passes supplémentaires,
   0-100), /save:<fichier.fdel> (créer un préréglage sans supprimer), /nolog,
-  /lang:de|en|es|fr (langue pour cet appel).
+  /lang:de|en|es|fr|zh-Hans (langue pour cet appel).
   Les commutateurs allemands des versions précédentes (/endgueltig, /ja,
   /ruhig, /papierkorb, /schreibschutz, /wiederholen, /speichern,
   /keinprotokoll, /kontextmenue:ein|aus) restent reconnus.

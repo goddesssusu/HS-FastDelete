@@ -1,6 +1,6 @@
 # HS-FastDelete
 
-[English](README.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md)
+[English](README.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [简体中文](README.zh-Hans.md)
 
 Dateien und Ordner blitzschnell löschen – endgültig oder in den Papierkorb.
 
@@ -21,7 +21,7 @@ HS-FastDelete (kurz **HS-fDel**) löscht große Ordner mit vielen Dateien um ein
 - **Protokoll** nach jedem Löschvorgang: Einträge, Ergebnis, Start, Ende und Dauer, alle Fehler.
 - **Sicher:** Verknüpfungen (Junctions, symbolische Links) werden nur als Link gelöscht – ihr Ziel bleibt unberührt. Laufwerke, Windows-, Programm- und Benutzerordner sind geschützt. Vor dem endgültigen Löschen fragt das Programm nach. Wer das nicht möchte, schaltet die Rückfrage unter *Extras → Vor dem endgültigen Löschen nachfragen* ab; die Wahl wird gemerkt. Ist der Papierkorb gewählt und liegen Elemente auf einem Netzlaufwerk, wird trotzdem immer gefragt.
 - **Schreibschutz wird respektiert:** Schreibgeschützte Dateien (z. B. in `.git\objects`) werden beim endgültigen Löschen standardmäßig **nicht** gelöscht – sie bleiben samt ihren Ordnern stehen, der Eintrag gilt als „teilweise“ (kein Fehler), und das Protokoll listet jede dieser Dateien auf. Wer sie mitlöschen will, schaltet *Extras → Schreibgeschützte Dateien löschen (Schreibschutz aufheben)* ein (wird gemerkt) bzw. nutzt `/readonly`.
-- **Vier Sprachen:** Deutsch, Englisch, Spanisch und Französisch – beim ersten Start wie Windows (sonst Englisch), umstellbar im Menü *Sprache*; auch Installation, Befehlszeile und Explorer-Kontextmenü
+- **Fünf Sprachen:** Deutsch, Englisch, Spanisch, Französisch und vereinfachtes Chinesisch – beim ersten Start wie Windows (sonst Englisch), umstellbar im Menü *Sprache*; auch Installation, Befehlszeile und Explorer-Kontextmenü
 - Helle und dunkle Darstellung (folgt standardmäßig Windows), Windows-Kontrastdesigns
 - Barrierearm: Mindestkontrast nach WCAG 2.1 AA, Schrift folgt der Windows-Textgröße, vollständig per Tastatur bedienbar, Statusmeldungen für Screenreader
 - 64-Bit-Programm, keine Installation von Laufzeitumgebungen nötig
@@ -109,7 +109,7 @@ HS-fDel.exe /contextmenu:on | /contextmenu:off
 | `/save:<Datei.fdel>` | Pfade und Optionen als Vorgabe speichern, ohne zu löschen |
 | `/nolog` | kein Protokoll schreiben |
 | `/contextmenu:on\|off` | Explorer-Kontextmenü für den angemeldeten Benutzer ein- bzw. austragen |
-| `/lang:de\|en\|es\|fr` | Sprache für diesen Aufruf (gilt auch für `HS-FastDelete.exe`) |
+| `/lang:de\|en\|es\|fr\|zh-Hans` | Sprache für diesen Aufruf (gilt auch für `HS-FastDelete.exe`) |
 
 Ohne `/lang` gilt die im Programm gewählte Sprache, sonst die von Windows. Die deutschen Schalter früherer Versionen (`/endgueltig`, `/ja`, `/ruhig`, `/papierkorb`, `/schreibschutz`, `/wiederholen`, `/speichern`, `/keinprotokoll`, `/kontextmenue:ein|aus`) werden weiterhin verstanden – bestehende Skripte und geplante Aufgaben laufen unverändert.
 
