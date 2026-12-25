@@ -54,6 +54,7 @@ OutputDir={#OutputDir}
 OutputBaseFilename={#AppName}_Setup
 Compression=lzma2/max
 SolidCompression=yes
+DisablePrecompiledFileVerifications=setupldre32
 ; Läuft die App beim Update noch, wird sie zum Schließen aufgefordert
 CloseApplications=yes
 ; Dateizuordnung .fdel (Vorgaben) – Explorer-Symbole neu laden

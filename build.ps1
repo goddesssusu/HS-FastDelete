@@ -23,16 +23,16 @@ $prog    = ([xml](Get-Content -LiteralPath $projekt -Raw -Encoding UTF8)).Projec
 if (-not $version) { throw "<Version> fehlt in $props." }
 if (-not $prog)    { throw "<AssemblyName> fehlt in $projekt." }
 
-# Alle vier ReadMe-Dateien müssen zur Version passen (Kopfzeile und Versionsliste)
+# Alle fünf ReadMe-Dateien müssen zur Version passen (Kopfzeile und Versionsliste)
 $v = [regex]::Escape($version)
-foreach ($datei in 'ReadMe.txt', 'ReadMe.de.txt', 'ReadMe.es.txt', 'ReadMe.fr.txt') {
+foreach ($datei in 'ReadMe.txt', 'ReadMe.de.txt', 'ReadMe.es.txt', 'ReadMe.fr.txt', 'ReadMe.zh-Hans.txt') {
     $readme = Get-Content -LiteralPath (Join-Path $root $datei) -Raw -Encoding UTF8
     if ($readme -notmatch "(?m)^$([regex]::Escape($prog)) $v\s*$" -or $readme -notmatch "(?m)^$v\s") {
         throw "$datei nennt '$prog $version' nicht in Kopfzeile und Versionsliste – bitte nachtragen."
     }
 }
 
-# Texte: alle Schlüssel in allen vier Sprachen, gleiche Platzhalter
+# Texte: alle Schlüssel in allen fünf Sprachen, gleiche Platzhalter
 & (Join-Path $root 'tools\Pruefe-Sprachen.ps1')
 
 $tests = Join-Path $root 'tests'
@@ -67,9 +67,12 @@ Compress-Archive -Path $paket -DestinationPath $zip
 if ($OhneSetup) { Write-Host "Fertig: $paket`n        $zip"; return }
 
 # Installationsprogramm mit Inno Setup 6 (https://jrsoftware.org/isinfo.php)
-$iscc = @("$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe",
-          "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe",
-          "$env:ProgramFiles\Inno Setup 6\ISCC.exe") |
+$isccRoots = @()
+if ($env:INNO_SETUP_HOME) { $isccRoots += $env:INNO_SETUP_HOME }
+$isccRoots += @("$env:LOCALAPPDATA\Programs\Inno Setup 6",
+                "${env:ProgramFiles(x86)}\Inno Setup 6",
+                "$env:ProgramFiles\Inno Setup 6")
+$iscc = $isccRoots | ForEach-Object { Join-Path $_ 'ISCC.exe' } |
         Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
 if (-not $iscc) { throw 'Inno Setup 6 nicht gefunden (ISCC.exe). Installieren: winget install JRSoftware.InnoSetup --scope user' }
 

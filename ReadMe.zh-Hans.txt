@@ -91,3 +91,8 @@ HS-FastDelete 使用 MIT 许可证，Copyright © 2026 HubeSoft（详见 LICENSE
 
 程序主页：https://hubesoft.de/projekte/hs-fastdelete/
 项目说明：https://github.com/goddesssusu/HS-FastDelete/blob/main/README.zh-Hans.md
+
+版本
+----
+1.5.0  预设文件（*.fdel）现在使用英文键名（Mode、Close、Retries）。仍可打开
+       使用旧德语键名的预设。
